@@ -1339,3 +1339,85 @@ ninja-keys::part(ninja-input-wrapper) {
   background-color: var(--global-theme-color);
   color: var(--global-text-color);
 }
+
+// Bio length switcher box on About page
+.bio-box {
+  display: flow-root;
+  margin-bottom: 1rem;
+  padding: 0.9rem 1.05rem;
+  border: 1px solid var(--global-divider-color);
+  border-radius: 0.45rem;
+  background-color: var(--global-card-bg-color);
+
+  .bio-box-header {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.5rem;
+    margin-bottom: 0.75rem;
+    padding-bottom: 0.55rem;
+    border-bottom: 1px solid var(--global-divider-color);
+  }
+
+  .bio-tabs {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.35rem;
+  }
+
+  .bio-label {
+    font-size: 0.75rem;
+    font-weight: 600;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    color: var(--global-text-color-light);
+    margin-right: 0.25rem;
+  }
+
+  .bio-tab,
+  .bio-copy-btn {
+    appearance: none;
+    border: 1px solid var(--global-divider-color);
+    background: transparent;
+    color: var(--global-text-color-light);
+    border-radius: 999px;
+    padding: 0.18rem 0.65rem;
+    font-size: 0.78rem;
+    line-height: 1.4;
+    cursor: pointer;
+    transition: background-color 0.15s ease, color 0.15s ease, border-color 0.15s ease;
+
+    &:hover {
+      color: var(--global-theme-color);
+      border-color: var(--global-theme-color);
+    }
+
+    &:focus-visible {
+      outline: 2px solid var(--global-theme-color);
+      outline-offset: 2px;
+    }
+  }
+
+  .bio-tab.is-active {
+    background-color: var(--global-theme-color);
+    border-color: var(--global-theme-color);
+    color: var(--global-hover-text-color);
+  }
+
+  .bio-copy-btn.is-copied {
+    color: var(--global-theme-color);
+    border-color: var(--global-theme-color);
+  }
+
+  .bio-panel {
+    & > *:last-child {
+      margin-bottom: 0;
+    }
+  }
+
+  .bio-panel[hidden] {
+    display: none;
+  }
+}
