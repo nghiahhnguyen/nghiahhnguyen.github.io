@@ -21,7 +21,6 @@ social: false
     <div class="bio-tabs" role="tablist" aria-label="Bio length">
       <span class="bio-label">Bio</span>
       <button type="button" class="bio-tab is-active" role="tab" aria-selected="true" data-bio-target="full">Full</button>
-      <button type="button" class="bio-tab" role="tab" aria-selected="false" data-bio-target="medium">Medium</button>
       <button type="button" class="bio-tab" role="tab" aria-selected="false" data-bio-target="short">Short</button>
       <button type="button" class="bio-tab" role="tab" aria-selected="false" data-bio-target="one-liner">One-liner</button>
     </div>
@@ -31,26 +30,22 @@ social: false
   <div class="bio-panel is-active" role="tabpanel" data-bio-panel="full" markdown="1">
 I am a PhD student in the [Computer and Information Science Department](https://www.cis.upenn.edu/) at the University of Pennsylvania, advised by [René Vidal](https://vidal-lab.github.io/).
 
-My research focuses on the **emergence and utilization of compositional structure** in foundation models for trustworthy machine learning. Rather than treating latent spaces as unstructured black boxes, I study how models encode compositional primitives (from hierarchical semantic taxonomies to algorithmic reasoning) and pursue two core questions:
+My research studies how compositional structure emerges in foundation models and how to use that structure for trustworthy machine learning. I focus on two questions:
 
-- **Principled concept recovery & verification:** How can we exploit hierarchical and compositional priors in representation space to extract reliable, faithful explanations and defend models against semantic vulnerabilities? (e.g., [HCEP](#nguyen2026hcep)).
-- **Learning dynamics & structural emergence:** Under what conditions do training objectives induce compositional geometry? I work on proving how multi-modal and self-supervised training dynamics translate compositional structure in data into geometric properties in representation space (e.g., [HAS](#nguyen2026hcld)).
+- **Recovering and verifying concepts:** How can hierarchical priors in representation space yield faithful explanations and defend models against semantic vulnerabilities (for example, [HCEP](#nguyen2026hcep))?
+- **Proving when structure emerges:** Which training objectives produce compositional geometry? I prove when multi-modal and self-supervised training turns compositional structure in data into geometric structure in representation space (for example, [HAS](#nguyen2026hcld)).
 
-Previously, I did my B.S. in Computer Science at the University of Science, Vietnam National University – Ho Chi Minh City, advised by [Minh-Triet Tran](https://www.fit.hcmus.edu.vn/~tmtriet/).
-I was also in the AI Residency program at FPT Software AI Center, working with [Thieu N. Vo](https://researchportal.bath.ac.uk/en/persons/thieu-vo/) and [Tan M. Nguyen](https://tanmnguyen89.github.io/).
-In Summer 2020, I was a Research Intern at the Distributed Information Systems Laboratory (LSIR), EPFL, working on Graph Neural Networks for SQL query optimization.
-  </div>
-
-  <div class="bio-panel" role="tabpanel" data-bio-panel="medium" hidden markdown="1">
-I am a PhD student in the [Computer and Information Science Department](https://www.cis.upenn.edu/) at the University of Pennsylvania, advised by [René Vidal](https://vidal-lab.github.io/). My research focuses on how compositional structure emerges in foundation models and how to use those structural priors for trustworthy machine learning. I prove when multi-modal and self-supervised training objectives induce hierarchical representation geometry ([HAS, NeurIPS 2026](#nguyen2026hcld)), and use those priors to recover faithful concept explanations ([HCEP, CVPR 2026](#nguyen2026hcep)) and defend classifiers against semantic vulnerabilities ([SSD](#nguyen2026ssd)). Previously, I earned my B.S. at the University of Science, VNU-HCM, completed the AI Residency at FPT Software AI Center, and interned at LSIR, EPFL.
+Before Penn, I earned my B.S. in Computer Science at the University of Science, Vietnam National University, Ho Chi Minh City, advised by [Minh-Triet Tran](https://www.fit.hcmus.edu.vn/~tmtriet/).
+I also completed the AI Residency at FPT Software AI Center with [Thieu N. Vo](https://researchportal.bath.ac.uk/en/persons/thieu-vo/) and [Tan M. Nguyen](https://tanmnguyen89.github.io/).
+In Summer 2020, I interned at the Distributed Information Systems Laboratory (LSIR) at EPFL, working on Graph Neural Networks for SQL query optimization.
   </div>
 
   <div class="bio-panel" role="tabpanel" data-bio-panel="short" hidden markdown="1">
-I am a PhD student in Computer and Information Science at the University of Pennsylvania, advised by [René Vidal](https://vidal-lab.github.io/). I study how compositional structure emerges in foundation models and how to use it for trustworthy ML: proving when training induces hierarchical concept geometry ([NeurIPS 2026](#nguyen2026hcld)), recovering faithful concept explanations ([CVPR 2026](#nguyen2026hcep)), and defending models against semantic vulnerabilities.
+I am a PhD student in Computer and Information Science at the University of Pennsylvania, advised by [René Vidal](https://vidal-lab.github.io/). I study how compositional structure emerges in foundation models ([NeurIPS 2026](#nguyen2026hcld)) and how to use that structure for trustworthy machine learning. My work recovers faithful concept explanations ([CVPR 2026](#nguyen2026hcep)) and defends models against semantic vulnerabilities.
   </div>
 
   <div class="bio-panel" role="tabpanel" data-bio-panel="one-liner" hidden markdown="1">
-PhD student in Computer and Information Science at UPenn (advised by [René Vidal](https://vidal-lab.github.io/)), researching compositional structure in foundation models for trustworthy machine learning.
+I am a PhD student in Computer and Information Science at UPenn, advised by [René Vidal](https://vidal-lab.github.io/), studying compositional structure for trustworthy machine learning.
   </div>
 </div>
 
