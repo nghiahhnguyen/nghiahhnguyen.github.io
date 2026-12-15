@@ -9,9 +9,11 @@ profile:
   image: prof_pic.jpg
   image_circular: false
   more_info: >
-    <p>Vietnamese name (with diacritical marks): Nguyễn H. H. Nghĩa.</p>
-    <p>Nghia (/ŋɪə/): pronounced like "near", replacing "n" with "ng".</p>
-    <p><a href="mailto:nghianhh@seas.upenn.edu">nghianhh@seas.upenn.edu</a></p>
+    <ul style="padding-left: 1.2rem; margin-bottom: 0;">
+      <li>Nghia (/ŋɪə/): pronounced like "near", replacing "n" with "ng".</li>
+      <li>Vietnamese name (with diacritical marks): Nguyễn H. H. Nghĩa.</li>
+      <li><a href="mailto:nghianhh@seas.upenn.edu">nghianhh@seas.upenn.edu</a></li>
+    </ul>
 
 news: true
 selected_papers: true
