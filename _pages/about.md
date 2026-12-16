@@ -2,7 +2,6 @@
 layout: about
 title: about
 permalink: /
-subtitle: PhD Student, <a href="https://www.cis.upenn.edu/">University of Pennsylvania</a>
 
 profile:
   align: right
